@@ -1,0 +1,20 @@
+{
+  "name": "ql-tea",
+  "version": "1.0.0",
+  "description": "Milk Tea Shop",
+  "main": "server/app.js",
+  "scripts": {
+    "start": "node server/app.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/dangfjffj/ql-tea/issues"
+  },
+  "homepage": "https://github.com/dangfjffj/ql-tea#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
